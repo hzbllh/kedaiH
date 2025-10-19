@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>H | CardGear & TCG Stuff</title>
+  <style>
+    :root {
+      --bg: #0f0f0f;
+      --accent: #00ffb3;
+      --text: #f0f0f0;
+      --card-bg: #1a1a1a;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    header {
+      text-align: center;
+      padding: 3rem 1rem 1rem;
+    }
+
+    h1 {
+      font-size: 2.8rem;
+      letter-spacing: 2px;
+      color: var(--accent);
+      margin: 0;
+    }
+
+    p.subtitle {
+      color: #aaa;
+      font-size: 1rem;
+      margin-top: 0.5rem;
+    }
+
+    main {
+      width: 100%;
+      max-width: 500px;
+      padding: 2rem 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid #2a2a2a;
+      border-radius: 1rem;
+      padding: 1rem 1.5rem;
+      transition: 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent);
+      box-shadow: 0 0 10px rgba(0, 255, 179, 0.2);
+    }
+
+    .card h3 {
+      margin: 0;
+      font-size: 1.2rem;
+      color: var(--accent);
+    }
+
+    .card p {
+      font-size: 0.9rem;
+      color: #ccc;
+      margin-top: 0.4rem;
+    }
+
+    .card a {
+      display: inline-block;
+      margin-top: 0.8rem;
+      text-decoration: none;
+      background: var(--accent);
+      color: #000;
+      padding: 0.5rem 1rem;
+      border-radius: 0.5rem;
+      font-weight: bold;
+      transition: 0.2s;
+    }
+
+    .card a:hover {
+      opacity: 0.85;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      font-size: 0.8rem;
+      color: #666;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>H</h1>
+    <p class="subtitle">Barang TCG & Gadget Pilihan Komuniti 🎴</p>
+  </header>
+
+  <main>
+    <div class="card">
+      <h3>Sleeve Ultra Clear</h3>
+      <p>RM3 je tapi shuffle sedap 🔥 Sesuai untuk kad harian.</p>
+      <a href="https://shopee.link/contoh" target="_blank">Lihat di Shopee</a>
+    </div>
+
+    <div class="card">
+      <h3>Toploader Tebal Premium</h3>
+      <p>Tebal dan tahan lama. Sesuai untuk kad rare & koleksi lama.</p>
+      <a href="https://vt.tiktok.com/contoh" target="_blank">Lihat di TikTok Shop</a>
+    </div>
+
+    <div class="card">
+      <h3>Lampu LED Rak Kad</h3>
+      <p>Bagi setup nampak lebih kemas & estetik 😌</p>
+      <a href="https://shopee.link/contoh2" target="_blank">Lihat di Shopee</a>
+    </div>
+  </main>
+
+  <footer>
+    © 2025 H — komuniti kecil, minat besar 💫
+  </footer>
+</body>
+</html>
